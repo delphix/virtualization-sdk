@@ -30,7 +30,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "bump2version == 1.0.1",
-    "packaging == 26.3",
+    "packaging == 26.4",
     "pluggy == 1.7.0",
     "pyparsing == 3.3.3",
     "pytest == 9.2.0",
