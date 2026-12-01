@@ -56,7 +56,7 @@ dev = [
     "mccabe == 0.7.0",
     "mock == 5.2.0",
     "more-itertools == 11.2.1",
-    "packaging == 26.3",
+    "packaging == 26.4",
     "pluggy == 1.7.0",
     "pycodestyle == 2.15.0",
     "pyflakes == 4.1.0",
